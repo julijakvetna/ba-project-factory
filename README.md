@@ -34,7 +34,7 @@ Each prompt is:
 
 ### Option 1 — Install as a skill (Claude / Cowork)
 
-1. Download [`ba-project-factory.skill`](https://github.com/YOUR_USERNAME/ba-project-factory/releases/latest)
+1. Download [`ba-project-factory.skill`](https://github.com/julijakvetna/ba-project-factory/releases/latest)
 2. Open Claude desktop (Cowork mode)
 3. Go to **Settings → Skills → Install from file**
 4. Select the downloaded `.skill` file
