@@ -1,5 +1,6 @@
 ---
 name: ba-project-factory
+author: julijakvetna
 description: >
   Comprehensive Business Analyst lifecycle assistant for enterprise software delivery projects.
   Use this skill whenever the user is working on any BA activity — requirements gathering,
